@@ -1,4 +1,4 @@
-Really Janky Studios Wiki  
+RJ Studios Official Website Wiki
 > Not just Janky,  
 > But Really Janky!
 ***
